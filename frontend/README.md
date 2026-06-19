@@ -71,3 +71,10 @@ export default defineConfig([
   },
 ])
 ```
+
+## Run
+
+```bash
+cd frontend
+pnpm dev
+```

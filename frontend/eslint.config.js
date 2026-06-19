@@ -19,4 +19,13 @@ export default defineConfig([
       globals: globals.browser,
     },
   },
+  {
+    // Primitivos generados por shadcn: exportan helpers (p. ej. `buttonVariants`)
+    // junto al componente, lo que choca con la regla de fast-refresh. No los editamos
+    // a mano, así que relajamos la regla solo aquí.
+    files: ['src/components/ui/**'],
+    rules: {
+      'react-refresh/only-export-components': 'off',
+    },
+  },
 ])
