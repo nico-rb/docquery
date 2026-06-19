@@ -24,6 +24,8 @@ exclude-newer = "7 days"
 
 [dependency-groups]
 dev = [
+    "beautifulsoup4==4.15.0",
+    "docling==2.101.0",
     "ipykernel==7.2.0",
     "pytest==9.0.3",
     "ruff==0.15.15",
