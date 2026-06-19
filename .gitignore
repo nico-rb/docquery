@@ -37,6 +37,7 @@ pnpm-debug.log*
 Thumbs.db
 *.code-workspace
 TODOs.md
+docs/
 
 # Logs
 *.log
