@@ -38,6 +38,7 @@ Thumbs.db
 *.code-workspace
 TODOs.md
 docs/
+local.md
 
 # Logs
 *.log
